@@ -1,0 +1,115 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, #e4dcfa 0%, #a684d7 60%, #684297 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.main-heading {
+  text-align: center;
+  font-size: 3rem;
+  color: #4c1d95;
+  font-family: "Comic Neue", cursive;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-shadow: 0px 2px 10px rgba(255, 255, 255, 0.4);
+}
+
+.main-container {
+  width: 100%;
+  max-width: 550px;
+  padding: 40px 40px;
+  border-radius: 40px;
+  text-align: center;
+  overflow: hidden;
+  background: #e9e1f9;
+  box-shadow: 15px 15px 30px rgba(70, 30, 110, 0.25),
+    -15px -15px 30px rgba(255, 255, 255, 0.55);
+}
+
+.counting-number {
+  font-size: 6rem;
+  color: #4c1d95;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-shadow: 0px 2px 8px rgba(76, 29, 149, 0.15);
+}
+
+.add-sub-btn {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  justify-items: center;
+  margin-bottom: 25px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  justify-items: center;
+  align-items: center;
+}
+
+button {
+  border: none;
+  color: #4c1d95;
+  cursor: pointer;
+  font-family: "Comic Neue", cursive;
+  transition: box-shadow 0.15s ease, transform 0.1s ease;
+  background: #f3edfd;
+  box-shadow: 6px 6px 16px rgba(85, 40, 135, 0.18),
+    -6px -6px 16px rgba(255, 255, 255, 0.65);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 4px 4px 12px rgba(85, 40, 135, 0.15),
+    -4px -4px 12px rgba(255, 255, 255, 0.65);
+}
+
+button:active {
+  box-shadow: inset 5px 5px 10px rgba(85, 40, 135, 0.2),
+    inset -5px -5px 10px rgba(255, 255, 255, 0.6);
+  transform: scale(0.95);
+}
+
+button:focus {
+  outline: none;
+}
+
+.dec,
+.inc {
+  width: 100%;
+  height: 120px;
+  border-radius: 28px;
+  font-size: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+}
+
+.reset {
+  width: 85px;
+  height: 75px;
+  border-radius: 24px;
+  font-size: 1.6rem;
+  color: #6b21a8;
+}
+
+.add,
+.sub {
+  width: 60px;
+  height: 60px;
+  border-radius: 40px;
+  font-size: 1.2rem;
+}
